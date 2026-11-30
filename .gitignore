@@ -12,5 +12,6 @@
 *.log
 *.vrb
 *.typ
+!/docs/_extensions/**/*.typ
 *_files/
 **/*.quarto_ipynb
