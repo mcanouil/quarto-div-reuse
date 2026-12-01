@@ -9,5 +9,5 @@ authors:
 repository-code: "https://github.com/mcanouil/quarto-div-reuse"
 url: "http://m.canouil.dev/quarto-div-reuse/"
 license: "MIT"
-date-released: "2026-11-28"
-version: 1.5.2
+date-released: "2026-12-01"
+version: 1.5.3
