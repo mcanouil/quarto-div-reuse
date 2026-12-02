@@ -12,6 +12,17 @@ This will install the extension under the `_extensions` subdirectory.
 
 If you're using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.div-reuse` in the front matter of a page.
+The extension then leaves every div on that page as it is.
+
+```yaml
+extensions:
+  div-reuse:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-div-reuse/>: the reuse attributes, the three transforms, variable substitution, the reuse limit, and every one of them rendered.
