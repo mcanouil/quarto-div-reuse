@@ -1,0 +1,18 @@
+---
+title: "Enabled fixture"
+format: html
+filters:
+  - div-reuse
+extensions:
+  div-reuse:
+    vars:
+      who: Ada
+---
+
+::: {#source}
+Source text for {{who}}.
+:::
+
+::: {#target reuse="source"}
+Placeholder text.
+:::

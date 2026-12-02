@@ -1,0 +1,19 @@
+---
+title: "Disabled fixture"
+format: html
+filters:
+  - div-reuse
+extensions:
+  div-reuse:
+    enabled: false
+    vars:
+      who: Ada
+---
+
+::: {#source}
+Source text for {{who}}.
+:::
+
+::: {#target reuse="source"}
+Placeholder text.
+:::
