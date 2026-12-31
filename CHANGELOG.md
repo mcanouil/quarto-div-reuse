@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: A wrong option no longer stops a Quarto 2 build. Both versions now show a warning and write the page. (#54)
+
 ## 1.6.0 (2026-12-02)
 
 - feat: Add the `enabled` option to turn the extension off on a page.
